@@ -1,0 +1,7 @@
+Target: ffm
+Version: 1.24.0-FFM-832268be93
+JVM options: -Dbrotli4j.backend=ffm -Dbenchmark.backend=ffm
+41ea62d13c8a7c97ba5f0f95e06c31eb83fb31991effe722db12f3d14f1f90ba  target/benchmarks.jar
+367deedc614a5526ff811f5dc478cb8d7f0045ec95ffa8e439045d314c1d4b35  target/brotli-artifacts/brotli4j-1.24.0-FFM-832268be93.jar
+e05ea257de44f109f89188c8cd57fa37efb7574047ad3993b501eb068352e4af  target/brotli-artifacts/native-linux-x86_64-1.24.0-FFM-832268be93.jar
+600b895062e9c79638c2c68b30a69ee31b4528c7f10fe29bec10e302b4bd9f14  target/brotli-artifacts/service-1.24.0-FFM-832268be93.jar

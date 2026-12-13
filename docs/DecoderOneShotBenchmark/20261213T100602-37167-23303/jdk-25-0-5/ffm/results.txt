@@ -1,0 +1,31 @@
+Benchmark                                              (data)  (inputSize)  Mode  Cnt       Score     Error   Units
+DecoderOneShotBenchmark.decompress                       text          256  avgt   15       2.631 ±   0.086   us/op
+DecoderOneShotBenchmark.decompress:gc.alloc.rate         text          256  avgt   15     284.444 ±   9.106  MB/sec
+DecoderOneShotBenchmark.decompress:gc.alloc.rate.norm    text          256  avgt   15     784.004 ±   0.001    B/op
+DecoderOneShotBenchmark.decompress:gc.count              text          256  avgt   15      17.000            counts
+DecoderOneShotBenchmark.decompress:gc.time               text          256  avgt   15      38.000                ms
+DecoderOneShotBenchmark.decompress                       text        16384  avgt   15      21.430 ±   0.090   us/op
+DecoderOneShotBenchmark.decompress:gc.alloc.rate         text        16384  avgt   15     751.891 ±   3.548  MB/sec
+DecoderOneShotBenchmark.decompress:gc.alloc.rate.norm    text        16384  avgt   15   16896.030 ±  12.519    B/op
+DecoderOneShotBenchmark.decompress:gc.count              text        16384  avgt   15      46.000            counts
+DecoderOneShotBenchmark.decompress:gc.time               text        16384  avgt   15      86.000                ms
+DecoderOneShotBenchmark.decompress                       text       131072  avgt   15     187.293 ±   0.380   us/op
+DecoderOneShotBenchmark.decompress:gc.alloc.rate         text       131072  avgt   15     669.766 ±   1.383  MB/sec
+DecoderOneShotBenchmark.decompress:gc.alloc.rate.norm    text       131072  avgt   15  131541.598 ±  54.252    B/op
+DecoderOneShotBenchmark.decompress:gc.count              text       131072  avgt   15      48.000            counts
+DecoderOneShotBenchmark.decompress:gc.time               text       131072  avgt   15      92.000                ms
+DecoderOneShotBenchmark.decompress                     random          256  avgt   15       0.592 ±   0.009   us/op
+DecoderOneShotBenchmark.decompress:gc.alloc.rate       random          256  avgt   15    1263.120 ±  18.711  MB/sec
+DecoderOneShotBenchmark.decompress:gc.alloc.rate.norm  random          256  avgt   15     784.001 ±   0.001    B/op
+DecoderOneShotBenchmark.decompress:gc.count            random          256  avgt   15      76.000            counts
+DecoderOneShotBenchmark.decompress:gc.time             random          256  avgt   15     115.000                ms
+DecoderOneShotBenchmark.decompress                     random        16384  avgt   15       2.605 ±   0.074   us/op
+DecoderOneShotBenchmark.decompress:gc.alloc.rate       random        16384  avgt   15    6194.998 ± 176.745  MB/sec
+DecoderOneShotBenchmark.decompress:gc.alloc.rate.norm  random        16384  avgt   15   16912.004 ±   0.001    B/op
+DecoderOneShotBenchmark.decompress:gc.count            random        16384  avgt   15     384.000            counts
+DecoderOneShotBenchmark.decompress:gc.time             random        16384  avgt   15     541.000                ms
+DecoderOneShotBenchmark.decompress                     random       131072  avgt   15      19.168 ±   0.325   us/op
+DecoderOneShotBenchmark.decompress:gc.alloc.rate       random       131072  avgt   15    6548.766 ± 111.565  MB/sec
+DecoderOneShotBenchmark.decompress:gc.alloc.rate.norm  random       131072  avgt   15  131600.027 ±   0.001    B/op
+DecoderOneShotBenchmark.decompress:gc.count            random       131072  avgt   15     456.000            counts
+DecoderOneShotBenchmark.decompress:gc.time             random       131072  avgt   15     654.000                ms

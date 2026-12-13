@@ -1,0 +1,21 @@
+Benchmark                                                                            Mode  Cnt     Score     Error   Units
+EncoderLifecycleBenchmark.createAndCloseEmptyStream                                  avgt   15     0.418 ±   0.014   us/op
+EncoderLifecycleBenchmark.createAndCloseEmptyStream:gc.alloc.rate                    avgt   15  1423.623 ±  49.923  MB/sec
+EncoderLifecycleBenchmark.createAndCloseEmptyStream:gc.alloc.rate.norm               avgt   15   624.001 ±   0.001    B/op
+EncoderLifecycleBenchmark.createAndCloseEmptyStream:gc.count                         avgt   15    87.000            counts
+EncoderLifecycleBenchmark.createAndCloseEmptyStream:gc.time                          avgt   15   115.000                ms
+EncoderLifecycleBenchmark.createAndCloseEmptyStreamOnFourThreads                     avgt   15     0.461 ±   0.028   us/op
+EncoderLifecycleBenchmark.createAndCloseEmptyStreamOnFourThreads:gc.alloc.rate       avgt   15  5241.500 ± 287.565  MB/sec
+EncoderLifecycleBenchmark.createAndCloseEmptyStreamOnFourThreads:gc.alloc.rate.norm  avgt   15   629.334 ±   8.346    B/op
+EncoderLifecycleBenchmark.createAndCloseEmptyStreamOnFourThreads:gc.count            avgt   15   321.000            counts
+EncoderLifecycleBenchmark.createAndCloseEmptyStreamOnFourThreads:gc.time             avgt   15   384.000                ms
+EncoderLifecycleBenchmark.createAndDestroyWrapper                                    avgt   15     0.214 ±   0.006   us/op
+EncoderLifecycleBenchmark.createAndDestroyWrapper:gc.alloc.rate                      avgt   15  1388.805 ±  38.663  MB/sec
+EncoderLifecycleBenchmark.createAndDestroyWrapper:gc.alloc.rate.norm                 avgt   15   312.000 ±   0.001    B/op
+EncoderLifecycleBenchmark.createAndDestroyWrapper:gc.count                           avgt   15    85.000            counts
+EncoderLifecycleBenchmark.createAndDestroyWrapper:gc.time                            avgt   15   108.000                ms
+EncoderLifecycleBenchmark.createAndDestroyWrapperOnFourThreads                       avgt   15     0.220 ±   0.002   us/op
+EncoderLifecycleBenchmark.createAndDestroyWrapperOnFourThreads:gc.alloc.rate         avgt   15  5416.664 ±  50.519  MB/sec
+EncoderLifecycleBenchmark.createAndDestroyWrapperOnFourThreads:gc.alloc.rate.norm    avgt   15   311.993 ±   0.018    B/op
+EncoderLifecycleBenchmark.createAndDestroyWrapperOnFourThreads:gc.count              avgt   15   333.000            counts
+EncoderLifecycleBenchmark.createAndDestroyWrapperOnFourThreads:gc.time               avgt   15   410.000                ms

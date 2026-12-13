@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1270" height="1080" viewBox="0 0 1270 1080">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:system-ui,-apple-system,sans-serif;fill:#1f2937}.title{font-size:22px;font-weight:700}.label{font-size:13px}.tick{font-size:12px;fill:#4b5563}.value{font-size:12px;font-weight:600}</style>
+<text x="422.5" y="32" class="title">Execution time (bar length relative to row worst)</text>
+<rect x="422.5" y="50" width="15" height="15" rx="2" fill="#6b7280"/>
+<text x="444.5" y="63" class="label">main</text>
+<rect x="542.5" y="50" width="15" height="15" rx="2" fill="#2563eb"/>
+<text x="564.5" y="63" class="label">jni</text>
+<rect x="662.5" y="50" width="15" height="15" rx="2" fill="#ea580c"/>
+<text x="684.5" y="63" class="label">ffm</text>
+<line x1="422.5" y1="93" x2="422.5" y2="1032" stroke="#e5e7eb"/>
+<text x="422.5" y="1055" text-anchor="middle" class="tick">0%</text>
+<line x1="572.5" y1="93" x2="572.5" y2="1032" stroke="#e5e7eb"/>
+<text x="572.5" y="1055" text-anchor="middle" class="tick">25%</text>
+<line x1="722.5" y1="93" x2="722.5" y2="1032" stroke="#e5e7eb"/>
+<text x="722.5" y="1055" text-anchor="middle" class="tick">50%</text>
+<line x1="872.5" y1="93" x2="872.5" y2="1032" stroke="#e5e7eb"/>
+<text x="872.5" y="1055" text-anchor="middle" class="tick">75%</text>
+<line x1="1022.5" y1="93" x2="1022.5" y2="1032" stroke="#e5e7eb"/>
+<text x="1022.5" y="1055" text-anchor="middle" class="tick">100%</text>
+<line x1="422.5" y1="93" x2="422.5" y2="1032" stroke="#6b7280" stroke-width="1.5"/>
+<text x="410.5" y="154.0" text-anchor="end" class="label">compressDataset · bufferSize=64 bytes, quality=1</text>
+<rect x="422.5" y="118.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1028.5" y="131.0" class="value">14,594 ± 51.2 us/op (±0%)</text>
+<rect x="422.5" y="141.0" width="597.1" height="18" rx="2" fill="#2563eb"/>
+<text x="1025.6" y="154.0" class="value">14,524 ± 131 us/op (-0.5%)</text>
+<rect x="422.5" y="164.0" width="561.9" height="18" rx="2" fill="#ea580c"/>
+<text x="990.4" y="177.0" class="value">★ 13,667 ± 24.9 us/op (-6.3%)</text>
+<text x="410.5" y="244.0" text-anchor="end" class="label">compressDataset · bufferSize=64 bytes, quality=4</text>
+<rect x="422.5" y="208.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1028.5" y="221.0" class="value">1,991 ± 9.249 us/op (±0%)</text>
+<rect x="422.5" y="231.0" width="577.7" height="18" rx="2" fill="#2563eb"/>
+<text x="1006.2" y="244.0" class="value">1,917 ± 8.454 us/op (-3.7%)</text>
+<rect x="422.5" y="254.0" width="540.7" height="18" rx="2" fill="#ea580c"/>
+<text x="969.2" y="267.0" class="value">★ 1,794 ± 8.674 us/op (-9.9%)</text>
+<text x="410.5" y="334.0" text-anchor="end" class="label">compressDataset · bufferSize=512 bytes, quality=1</text>
+<rect x="422.5" y="298.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1028.5" y="311.0" class="value">3,845 ± 9.380 us/op (±0%)</text>
+<rect x="422.5" y="321.0" width="598.2" height="18" rx="2" fill="#2563eb"/>
+<text x="1026.7" y="334.0" class="value">3,834 ± 20.9 us/op (-0.3%)</text>
+<rect x="422.5" y="344.0" width="580.8" height="18" rx="2" fill="#ea580c"/>
+<text x="1009.3" y="357.0" class="value">★ 3,722 ± 11.5 us/op (-3.2%)</text>
+<text x="410.5" y="424.0" text-anchor="end" class="label">compressDataset · bufferSize=512 bytes, quality=4</text>
+<rect x="422.5" y="388.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1028.5" y="401.0" class="value">1,718 ± 7.455 us/op (±0%)</text>
+<rect x="422.5" y="411.0" width="578.8" height="18" rx="2" fill="#2563eb"/>
+<text x="1007.3" y="424.0" class="value">1,658 ± 5.523 us/op (-3.5%)</text>
+<rect x="422.5" y="434.0" width="570.6" height="18" rx="2" fill="#ea580c"/>
+<text x="999.1" y="447.0" class="value">★ 1,634 ± 6.843 us/op (-4.9%)</text>
+<text x="410.5" y="514.0" text-anchor="end" class="label">compressDataset · bufferSize=4096 bytes, quality=1</text>
+<rect x="422.5" y="478.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1028.5" y="491.0" class="value">1,058 ± 5.481 us/op (±0%)</text>
+<rect x="422.5" y="501.0" width="598.9" height="18" rx="2" fill="#2563eb"/>
+<text x="1027.4" y="514.0" class="value">1,056 ± 1.927 us/op (-0.2%)</text>
+<rect x="422.5" y="524.0" width="589.1" height="18" rx="2" fill="#ea580c"/>
+<text x="1017.6" y="537.0" class="value">★ 1,038 ± 4.184 us/op (-1.8%)</text>
+<text x="410.5" y="604.0" text-anchor="end" class="label">compressDataset · bufferSize=4096 bytes, quality=4</text>
+<rect x="422.5" y="568.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1028.5" y="581.0" class="value">1,683 ± 4.927 us/op (±0%)</text>
+<rect x="422.5" y="591.0" width="575.9" height="18" rx="2" fill="#2563eb"/>
+<text x="1004.4" y="604.0" class="value">1,615 ± 7.189 us/op (-4.0%)</text>
+<rect x="422.5" y="614.0" width="571.3" height="18" rx="2" fill="#ea580c"/>
+<text x="999.8" y="627.0" class="value">★ 1,602 ± 2.398 us/op (-4.8%)</text>
+<text x="410.5" y="694.0" text-anchor="end" class="label">compressDataset · bufferSize=16384 bytes, quality=1</text>
+<rect x="422.5" y="658.0" width="598.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1026.5" y="671.0" class="value">663 ± 1.309 us/op (±0%)</text>
+<rect x="422.5" y="681.0" width="600.0" height="18" rx="2" fill="#2563eb"/>
+<text x="1028.5" y="694.0" class="value">665 ± 2.289 us/op (+0.3%)</text>
+<rect x="422.5" y="704.0" width="589.2" height="18" rx="2" fill="#ea580c"/>
+<text x="1017.7" y="717.0" class="value">★ 653 ± 2.155 us/op (-1.5%)</text>
+<text x="410.5" y="784.0" text-anchor="end" class="label">compressDataset · bufferSize=16384 bytes, quality=4</text>
+<rect x="422.5" y="748.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1028.5" y="761.0" class="value">1,684 ± 6.881 us/op (±0%)</text>
+<rect x="422.5" y="771.0" width="574.2" height="18" rx="2" fill="#2563eb"/>
+<text x="1002.7" y="784.0" class="value">1,612 ± 8.443 us/op (-4.3%)</text>
+<rect x="422.5" y="794.0" width="573.1" height="18" rx="2" fill="#ea580c"/>
+<text x="1001.6" y="807.0" class="value">★ 1,609 ± 7.821 us/op (-4.5%)</text>
+<text x="410.5" y="874.0" text-anchor="end" class="label">compressDataset · bufferSize=65536 bytes, quality=1</text>
+<rect x="422.5" y="838.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1028.5" y="851.0" class="value">508 ± 2.385 us/op (±0%)</text>
+<rect x="422.5" y="861.0" width="595.3" height="18" rx="2" fill="#2563eb"/>
+<text x="1023.8" y="874.0" class="value">504 ± 1.150 us/op (-0.8%)</text>
+<rect x="422.5" y="884.0" width="590.5" height="18" rx="2" fill="#ea580c"/>
+<text x="1019.0" y="897.0" class="value">★ 500 ± 1.976 us/op (-1.6%)</text>
+<text x="410.5" y="964.0" text-anchor="end" class="label">compressDataset · bufferSize=65536 bytes, quality=4</text>
+<rect x="422.5" y="928.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1028.5" y="941.0" class="value">1,683 ± 8.228 us/op (±0%)</text>
+<rect x="422.5" y="951.0" width="576.2" height="18" rx="2" fill="#2563eb"/>
+<text x="1004.7" y="964.0" class="value">1,616 ± 10.6 us/op (-4.0%)</text>
+<rect x="422.5" y="974.0" width="575.7" height="18" rx="2" fill="#ea580c"/>
+<text x="1004.2" y="987.0" class="value">★ 1,615 ± 5.235 us/op (-4.1%)</text>
+</svg>

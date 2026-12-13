@@ -1,0 +1,25 @@
+Benchmark                                                              (bufferSize)  Mode  Cnt     Score   Error   Units
+DecoderStreamBufferSizeBenchmark.decompressDataset                               64  avgt   15   447.838 ± 3.064   us/op
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.alloc.rate                 64  avgt   15     1.432 ± 0.010  MB/sec
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.alloc.rate.norm            64  avgt   15   672.625 ± 0.004    B/op
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.count                      64  avgt   15       ≈ 0          counts
+DecoderStreamBufferSizeBenchmark.decompressDataset                              512  avgt   15   319.218 ± 2.035   us/op
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.alloc.rate                512  avgt   15     3.347 ± 0.021  MB/sec
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.alloc.rate.norm           512  avgt   15  1120.449 ± 0.006    B/op
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.count                     512  avgt   15     3.000          counts
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.time                      512  avgt   15     6.000              ms
+DecoderStreamBufferSizeBenchmark.decompressDataset                             4096  avgt   15   302.381 ± 1.320   us/op
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.alloc.rate               4096  avgt   15    14.837 ± 0.065  MB/sec
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.alloc.rate.norm          4096  avgt   15  4704.424 ± 0.005    B/op
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.count                    4096  avgt   15     3.000          counts
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.time                     4096  avgt   15     6.000              ms
+DecoderStreamBufferSizeBenchmark.decompressDataset                            16384  avgt   15   297.477 ± 0.592   us/op
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.alloc.rate              16384  avgt   15    28.212 ± 0.056  MB/sec
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.alloc.rate.norm         16384  avgt   15  8800.417 ± 0.003    B/op
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.count                   16384  avgt   15     3.000          counts
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.time                    16384  avgt   15     6.000              ms
+DecoderStreamBufferSizeBenchmark.decompressDataset                            65536  avgt   15   297.284 ± 1.153   us/op
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.alloc.rate              65536  avgt   15    28.231 ± 0.109  MB/sec
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.alloc.rate.norm         65536  avgt   15  8800.416 ± 0.004    B/op
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.count                   65536  avgt   15     3.000          counts
+DecoderStreamBufferSizeBenchmark.decompressDataset:gc.time                    65536  avgt   15     6.000              ms

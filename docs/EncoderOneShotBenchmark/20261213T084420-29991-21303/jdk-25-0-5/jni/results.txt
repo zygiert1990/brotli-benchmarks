@@ -1,0 +1,61 @@
+Benchmark                                            (data)  (inputSize)  (quality)  Mode  Cnt       Score    Error   Units
+EncoderOneShotBenchmark.compress                       text          256          1  avgt   15       4.690 ±  0.020   us/op
+EncoderOneShotBenchmark.compress:gc.alloc.rate         text          256          1  avgt   15      94.352 ±  0.400  MB/sec
+EncoderOneShotBenchmark.compress:gc.alloc.rate.norm    text          256          1  avgt   15     464.007 ±  0.001    B/op
+EncoderOneShotBenchmark.compress:gc.count              text          256          1  avgt   15       6.000           counts
+EncoderOneShotBenchmark.compress:gc.time               text          256          1  avgt   15      12.000               ms
+EncoderOneShotBenchmark.compress                       text          256          4  avgt   15      14.232 ±  0.105   us/op
+EncoderOneShotBenchmark.compress:gc.alloc.rate         text          256          4  avgt   15      28.414 ±  0.210  MB/sec
+EncoderOneShotBenchmark.compress:gc.alloc.rate.norm    text          256          4  avgt   15     424.020 ±  0.001    B/op
+EncoderOneShotBenchmark.compress:gc.count              text          256          4  avgt   15       3.000           counts
+EncoderOneShotBenchmark.compress:gc.time               text          256          4  avgt   15       5.000               ms
+EncoderOneShotBenchmark.compress                       text        16384          1  avgt   15      35.091 ±  0.091   us/op
+EncoderOneShotBenchmark.compress:gc.alloc.rate         text        16384          1  avgt   15     101.965 ±  0.264  MB/sec
+EncoderOneShotBenchmark.compress:gc.alloc.rate.norm    text        16384          1  avgt   15    3752.049 ±  0.001    B/op
+EncoderOneShotBenchmark.compress:gc.count              text        16384          1  avgt   15       6.000           counts
+EncoderOneShotBenchmark.compress:gc.time               text        16384          1  avgt   15      13.000               ms
+EncoderOneShotBenchmark.compress                       text        16384          4  avgt   15     164.089 ±  0.991   us/op
+EncoderOneShotBenchmark.compress:gc.alloc.rate         text        16384          4  avgt   15      19.159 ±  0.117  MB/sec
+EncoderOneShotBenchmark.compress:gc.alloc.rate.norm    text        16384          4  avgt   15    3296.562 ±  0.733    B/op
+EncoderOneShotBenchmark.compress:gc.count              text        16384          4  avgt   15       3.000           counts
+EncoderOneShotBenchmark.compress:gc.time               text        16384          4  avgt   15       6.000               ms
+EncoderOneShotBenchmark.compress                       text       131072          1  avgt   15     289.903 ±  1.169   us/op
+EncoderOneShotBenchmark.compress:gc.alloc.rate         text       131072          1  avgt   15      77.696 ±  0.289  MB/sec
+EncoderOneShotBenchmark.compress:gc.alloc.rate.norm    text       131072          1  avgt   15   23619.074 ± 16.694    B/op
+EncoderOneShotBenchmark.compress:gc.count              text       131072          1  avgt   15       6.000           counts
+EncoderOneShotBenchmark.compress:gc.time               text       131072          1  avgt   15      12.000               ms
+EncoderOneShotBenchmark.compress                       text       131072          4  avgt   15     983.782 ±  4.087   us/op
+EncoderOneShotBenchmark.compress:gc.alloc.rate         text       131072          4  avgt   15      20.916 ±  0.087  MB/sec
+EncoderOneShotBenchmark.compress:gc.alloc.rate.norm    text       131072          4  avgt   15   21577.374 ±  0.008    B/op
+EncoderOneShotBenchmark.compress:gc.count              text       131072          4  avgt   15       3.000           counts
+EncoderOneShotBenchmark.compress:gc.time               text       131072          4  avgt   15       5.000               ms
+EncoderOneShotBenchmark.compress                     random          256          1  avgt   15       7.270 ±  0.016   us/op
+EncoderOneShotBenchmark.compress:gc.alloc.rate       random          256          1  avgt   15      68.210 ±  0.151  MB/sec
+EncoderOneShotBenchmark.compress:gc.alloc.rate.norm  random          256          1  avgt   15     520.010 ±  0.001    B/op
+EncoderOneShotBenchmark.compress:gc.count            random          256          1  avgt   15       3.000           counts
+EncoderOneShotBenchmark.compress:gc.time             random          256          1  avgt   15       6.000               ms
+EncoderOneShotBenchmark.compress                     random          256          4  avgt   15      15.619 ±  0.105   us/op
+EncoderOneShotBenchmark.compress:gc.alloc.rate       random          256          4  avgt   15      32.397 ±  0.817  MB/sec
+EncoderOneShotBenchmark.compress:gc.alloc.rate.norm  random          256          4  avgt   15     530.689 ± 16.693    B/op
+EncoderOneShotBenchmark.compress:gc.count            random          256          4  avgt   15       4.000           counts
+EncoderOneShotBenchmark.compress:gc.time             random          256          4  avgt   15       8.000               ms
+EncoderOneShotBenchmark.compress                     random        16384          1  avgt   15      54.559 ±  0.230   us/op
+EncoderOneShotBenchmark.compress:gc.alloc.rate       random        16384          1  avgt   15     290.993 ±  1.224  MB/sec
+EncoderOneShotBenchmark.compress:gc.alloc.rate.norm  random        16384          1  avgt   15   16648.077 ±  0.001    B/op
+EncoderOneShotBenchmark.compress:gc.count            random        16384          1  avgt   15      18.000           counts
+EncoderOneShotBenchmark.compress:gc.time             random        16384          1  avgt   15      36.000               ms
+EncoderOneShotBenchmark.compress                     random        16384          4  avgt   15     134.766 ±  0.661   us/op
+EncoderOneShotBenchmark.compress:gc.alloc.rate       random        16384          4  avgt   15     118.034 ±  0.580  MB/sec
+EncoderOneShotBenchmark.compress:gc.alloc.rate.norm  random        16384          4  avgt   15   16680.190 ±  0.002    B/op
+EncoderOneShotBenchmark.compress:gc.count            random        16384          4  avgt   15       9.000           counts
+EncoderOneShotBenchmark.compress:gc.time             random        16384          4  avgt   15      18.000               ms
+EncoderOneShotBenchmark.compress                     random       131072          1  avgt   15      43.509 ±  1.065   us/op
+EncoderOneShotBenchmark.compress:gc.alloc.rate       random       131072          1  avgt   15    2880.031 ± 70.809  MB/sec
+EncoderOneShotBenchmark.compress:gc.alloc.rate.norm  random       131072          1  avgt   15  131336.061 ±  0.001    B/op
+EncoderOneShotBenchmark.compress:gc.count            random       131072          1  avgt   15     202.000           counts
+EncoderOneShotBenchmark.compress:gc.time             random       131072          1  avgt   15     278.000               ms
+EncoderOneShotBenchmark.compress                     random       131072          4  avgt   15     194.237 ±  1.652   us/op
+EncoderOneShotBenchmark.compress:gc.alloc.rate       random       131072          4  avgt   15     644.905 ±  5.503  MB/sec
+EncoderOneShotBenchmark.compress:gc.alloc.rate.norm  random       131072          4  avgt   15  131347.206 ± 16.499    B/op
+EncoderOneShotBenchmark.compress:gc.count            random       131072          4  avgt   15      45.000           counts
+EncoderOneShotBenchmark.compress:gc.time             random       131072          4  avgt   15      82.000               ms

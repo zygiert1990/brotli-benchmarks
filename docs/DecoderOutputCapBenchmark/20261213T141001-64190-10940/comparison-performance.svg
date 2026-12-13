@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1255" height="540" viewBox="0 0 1255 540">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:system-ui,-apple-system,sans-serif;fill:#1f2937}.title{font-size:22px;font-weight:700}.label{font-size:13px}.tick{font-size:12px;fill:#4b5563}.value{font-size:12px;font-weight:600}</style>
+<text x="415.0" y="32" class="title">Execution time (bar length relative to row worst)</text>
+<rect x="415.0" y="50" width="15" height="15" rx="2" fill="#6b7280"/>
+<text x="437.0" y="63" class="label">main</text>
+<rect x="535.0" y="50" width="15" height="15" rx="2" fill="#2563eb"/>
+<text x="557.0" y="63" class="label">jni</text>
+<rect x="655.0" y="50" width="15" height="15" rx="2" fill="#ea580c"/>
+<text x="677.0" y="63" class="label">ffm</text>
+<line x1="415.0" y1="93" x2="415.0" y2="492" stroke="#e5e7eb"/>
+<text x="415.0" y="515" text-anchor="middle" class="tick">0%</text>
+<line x1="565.0" y1="93" x2="565.0" y2="492" stroke="#e5e7eb"/>
+<text x="565.0" y="515" text-anchor="middle" class="tick">25%</text>
+<line x1="715.0" y1="93" x2="715.0" y2="492" stroke="#e5e7eb"/>
+<text x="715.0" y="515" text-anchor="middle" class="tick">50%</text>
+<line x1="865.0" y1="93" x2="865.0" y2="492" stroke="#e5e7eb"/>
+<text x="865.0" y="515" text-anchor="middle" class="tick">75%</text>
+<line x1="1015.0" y1="93" x2="1015.0" y2="492" stroke="#e5e7eb"/>
+<text x="1015.0" y="515" text-anchor="middle" class="tick">100%</text>
+<line x1="415.0" y1="93" x2="415.0" y2="492" stroke="#6b7280" stroke-width="1.5"/>
+<text x="403.0" y="154.0" text-anchor="end" class="label">decompressDataset · maxOutputChunkSize=64 bytes</text>
+<rect x="415.0" y="118.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1021.0" y="131.0" class="value">1,061 ± 2.826 us/op (±0%)</text>
+<rect x="415.0" y="141.0" width="592.5" height="18" rx="2" fill="#2563eb"/>
+<text x="1013.5" y="154.0" class="value">1,048 ± 5.224 us/op (-1.2%)</text>
+<rect x="415.0" y="164.0" width="246.5" height="18" rx="2" fill="#ea580c"/>
+<text x="667.5" y="177.0" class="value">★ 436 ± 3.595 us/op (-58.9%)</text>
+<text x="403.0" y="244.0" text-anchor="end" class="label">decompressDataset · maxOutputChunkSize=512 bytes</text>
+<rect x="415.0" y="208.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1021.0" y="221.0" class="value">398 ± 1.320 us/op (±0%)</text>
+<rect x="415.0" y="231.0" width="596.6" height="18" rx="2" fill="#2563eb"/>
+<text x="1017.6" y="244.0" class="value">396 ± 0.908 us/op (-0.6%)</text>
+<rect x="415.0" y="254.0" width="474.6" height="18" rx="2" fill="#ea580c"/>
+<text x="895.6" y="267.0" class="value">★ 315 ± 1.564 us/op (-20.9%)</text>
+<text x="403.0" y="334.0" text-anchor="end" class="label">decompressDataset · maxOutputChunkSize=4096 bytes</text>
+<rect x="415.0" y="298.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1021.0" y="311.0" class="value">316 ± 1.202 us/op (±0%)</text>
+<rect x="415.0" y="321.0" width="589.4" height="18" rx="2" fill="#2563eb"/>
+<text x="1010.4" y="334.0" class="value">310 ± 0.714 us/op (-1.8%)</text>
+<rect x="415.0" y="344.0" width="572.1" height="18" rx="2" fill="#ea580c"/>
+<text x="993.1" y="357.0" class="value">★ 301 ± 1.639 us/op (-4.7%)</text>
+<text x="403.0" y="424.0" text-anchor="end" class="label">decompressDataset · maxOutputChunkSize=65536 bytes</text>
+<rect x="415.0" y="388.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="1021.0" y="401.0" class="value">304 ± 0.700 us/op (±0%)</text>
+<rect x="415.0" y="411.0" width="589.5" height="18" rx="2" fill="#2563eb"/>
+<text x="1010.5" y="424.0" class="value">298 ± 0.682 us/op (-1.8%)</text>
+<rect x="415.0" y="434.0" width="586.4" height="18" rx="2" fill="#ea580c"/>
+<text x="1007.4" y="447.0" class="value">★ 297 ± 0.755 us/op (-2.3%)</text>
+</svg>

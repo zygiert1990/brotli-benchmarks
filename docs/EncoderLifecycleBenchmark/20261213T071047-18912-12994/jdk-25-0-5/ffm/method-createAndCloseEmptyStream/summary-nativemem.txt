@@ -1,0 +1,4 @@
+       bytes  percent  samples  top
+  ----------  -------  -------  ---
+ 40231216741  100.00%  5769654  malloc_hook
+       19600    0.00%        2  realloc_hook

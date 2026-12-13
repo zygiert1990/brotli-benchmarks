@@ -1,0 +1,90 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.zygiert.DecoderOneShotBenchmark.decompress",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "~/.sdkman/candidates/java/25.0.5.0+8-tem/bin/java",
+        "jvmArgs" : [
+            "-Dbrotli4j.backend=jni",
+            "-Dbenchmark.backend=jni",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+AlwaysPreTouch",
+            "-XX:+UseG1GC",
+            "--enable-native-access=ALL-UNNAMED"
+        ],
+        "jdkVersion" : "25.0.5",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.5+8-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "3 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "5 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "data" : "text",
+            "inputSize" : "256"
+        },
+        "primaryMetric" : {
+            "score" : 19.52011908553799,
+            "scoreError" : 0.27645733396839334,
+            "scoreConfidence" : [
+                19.243661751569594,
+                19.796576419506383
+            ],
+            "scorePercentiles" : {
+                "0.0" : 19.50350897715438,
+                "50.0" : 19.52365878714756,
+                "90.0" : 19.53318949231202,
+                "95.0" : 19.53318949231202,
+                "99.0" : 19.53318949231202,
+                "99.9" : 19.53318949231202,
+                "99.99" : 19.53318949231202,
+                "99.999" : 19.53318949231202,
+                "99.9999" : 19.53318949231202,
+                "100.0" : 19.53318949231202
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    19.53318949231202,
+                    19.50350897715438,
+                    19.52365878714756
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+            "async" : {
+                "score" : "NaN",
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    "NaN",
+                    "NaN"
+                ],
+                "scorePercentiles" : {
+                    "0.0" : "NaN",
+                    "50.0" : "NaN",
+                    "90.0" : "NaN",
+                    "95.0" : "NaN",
+                    "99.0" : "NaN",
+                    "99.9" : "NaN",
+                    "99.99" : "NaN",
+                    "99.999" : "NaN",
+                    "99.9999" : "NaN",
+                    "100.0" : "NaN"
+                },
+                "scoreUnit" : "---",
+                "rawData" : [
+                    [
+                        "NaN"
+                    ]
+                ]
+            }
+        }
+    }
+]
+
+

@@ -1,0 +1,4 @@
+       bytes  percent  samples  top
+  ----------  -------  -------  ---
+ 11577953855   99.15%   640531  malloc_hook
+    99548416    0.85%    70702  calloc_hook

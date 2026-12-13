@@ -1,0 +1,51 @@
+Benchmark                                                            (bufferSize)  (quality)  Mode  Cnt       Score     Error   Units
+EncoderStreamBufferSizeBenchmark.compressDataset                               64          1  avgt   15   14524.072 ± 131.170   us/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate                 64          1  avgt   15      14.718 ±   0.132  MB/sec
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate.norm            64          1  avgt   15  224140.268 ±   0.167    B/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.count                      64          1  avgt   15       1.000            counts
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.time                       64          1  avgt   15       2.000                ms
+EncoderStreamBufferSizeBenchmark.compressDataset                               64          4  avgt   15    1917.284 ±   8.454   us/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate                 64          4  avgt   15       4.291 ±   0.019  MB/sec
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate.norm            64          4  avgt   15    8627.163 ±   1.036    B/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.count                      64          4  avgt   15       3.000            counts
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.time                       64          4  avgt   15       4.000                ms
+EncoderStreamBufferSizeBenchmark.compressDataset                              512          1  avgt   15    3833.639 ±  20.874   us/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate                512          1  avgt   15       7.186 ±   0.039  MB/sec
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate.norm           512          1  avgt   15   28886.328 ±   2.090    B/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.count                     512          1  avgt   15       3.000            counts
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.time                      512          1  avgt   15       4.000                ms
+EncoderStreamBufferSizeBenchmark.compressDataset                              512          4  avgt   15    1657.563 ±   5.523   us/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate                512          4  avgt   15       4.963 ±   0.017  MB/sec
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate.norm           512          4  avgt   15    8626.325 ±   0.021    B/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.count                     512          4  avgt   15       3.000            counts
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.time                      512          4  avgt   15       3.000                ms
+EncoderStreamBufferSizeBenchmark.compressDataset                             4096          1  avgt   15    1055.553 ±   1.927   us/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate               4096          1  avgt   15       4.446 ±   0.008  MB/sec
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate.norm          4096          1  avgt   15    4921.479 ±   0.016    B/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.count                    4096          1  avgt   15       3.000            counts
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.time                     4096          1  avgt   15       3.000                ms
+EncoderStreamBufferSizeBenchmark.compressDataset                             4096          4  avgt   15    1615.085 ±   7.189   us/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate               4096          4  avgt   15       5.094 ±   0.023  MB/sec
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate.norm          4096          4  avgt   15    8626.263 ±   0.026    B/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.count                    4096          4  avgt   15       3.000            counts
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.time                     4096          4  avgt   15       5.000                ms
+EncoderStreamBufferSizeBenchmark.compressDataset                            16384          1  avgt   15     664.844 ±   2.289   us/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate              16384          1  avgt   15       6.829 ±   0.024  MB/sec
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate.norm         16384          1  avgt   15    4760.932 ±   0.010    B/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.count                   16384          1  avgt   15       3.000            counts
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.time                    16384          1  avgt   15       3.000                ms
+EncoderStreamBufferSizeBenchmark.compressDataset                            16384          4  avgt   15    1611.683 ±   8.443   us/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate              16384          4  avgt   15       5.104 ±   0.027  MB/sec
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate.norm         16384          4  avgt   15    8626.259 ±   0.025    B/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.count                   16384          4  avgt   15       3.000            counts
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.time                    16384          4  avgt   15       3.000                ms
+EncoderStreamBufferSizeBenchmark.compressDataset                            65536          1  avgt   15     503.622 ±   1.150   us/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate              65536          1  avgt   15      16.695 ±   0.038  MB/sec
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate.norm         65536          1  avgt   15    8816.704 ±   0.003    B/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.count                   65536          1  avgt   15       3.000            counts
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.time                    65536          1  avgt   15       6.000                ms
+EncoderStreamBufferSizeBenchmark.compressDataset                            65536          4  avgt   15    1616.057 ±  10.558   us/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate              65536          4  avgt   15       5.091 ±   0.033  MB/sec
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.alloc.rate.norm         65536          4  avgt   15    8626.265 ±   0.030    B/op
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.count                   65536          4  avgt   15       3.000            counts
+EncoderStreamBufferSizeBenchmark.compressDataset:gc.time                    65536          4  avgt   15       4.000                ms

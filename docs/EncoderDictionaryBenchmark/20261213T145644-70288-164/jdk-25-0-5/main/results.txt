@@ -1,0 +1,10 @@
+Benchmark                                                                    Mode  Cnt    Score   Error   Units
+EncoderDictionaryBenchmark.compressMessageWithDictionary                     avgt   15   27.970 ± 0.157   us/op
+EncoderDictionaryBenchmark.compressMessageWithDictionary:gc.alloc.rate       avgt   15   23.459 ± 0.132  MB/sec
+EncoderDictionaryBenchmark.compressMessageWithDictionary:gc.alloc.rate.norm  avgt   15  688.039 ± 0.001    B/op
+EncoderDictionaryBenchmark.compressMessageWithDictionary:gc.count            avgt   15    3.000          counts
+EncoderDictionaryBenchmark.compressMessageWithDictionary:gc.time             avgt   15    6.000              ms
+EncoderDictionaryBenchmark.prepareAndCloseDictionary                         avgt   15  430.471 ± 8.996   us/op
+EncoderDictionaryBenchmark.prepareAndCloseDictionary:gc.alloc.rate           avgt   15    0.196 ± 0.004  MB/sec
+EncoderDictionaryBenchmark.prepareAndCloseDictionary:gc.alloc.rate.norm      avgt   15   88.601 ± 0.013    B/op
+EncoderDictionaryBenchmark.prepareAndCloseDictionary:gc.count                avgt   15      ≈ 0          counts

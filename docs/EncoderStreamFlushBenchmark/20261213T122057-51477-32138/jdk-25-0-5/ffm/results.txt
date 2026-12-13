@@ -1,0 +1,31 @@
+Benchmark                                                             (messageSize)  Mode  Cnt       Score     Error   Units
+EncoderStreamFlushBenchmark.flushEveryMessage                                    64  avgt   15   22437.273 ± 103.040   us/op
+EncoderStreamFlushBenchmark.flushEveryMessage:gc.alloc.rate                      64  avgt   15      15.484 ±   0.071  MB/sec
+EncoderStreamFlushBenchmark.flushEveryMessage:gc.alloc.rate.norm                 64  avgt   15  364303.410 ±   0.447    B/op
+EncoderStreamFlushBenchmark.flushEveryMessage:gc.count                           64  avgt   15       3.000            counts
+EncoderStreamFlushBenchmark.flushEveryMessage:gc.time                            64  avgt   15       6.000                ms
+EncoderStreamFlushBenchmark.flushEveryMessage                                   512  avgt   15    6661.581 ±  25.330   us/op
+EncoderStreamFlushBenchmark.flushEveryMessage:gc.alloc.rate                     512  avgt   15       6.635 ±   0.025  MB/sec
+EncoderStreamFlushBenchmark.flushEveryMessage:gc.alloc.rate.norm                512  avgt   15   46345.329 ±   0.102    B/op
+EncoderStreamFlushBenchmark.flushEveryMessage:gc.count                          512  avgt   15       3.000            counts
+EncoderStreamFlushBenchmark.flushEveryMessage:gc.time                           512  avgt   15       6.000                ms
+EncoderStreamFlushBenchmark.flushEveryMessage                                  4096  avgt   15    2798.677 ±  12.702   us/op
+EncoderStreamFlushBenchmark.flushEveryMessage:gc.alloc.rate                    4096  avgt   15       2.475 ±   0.013  MB/sec
+EncoderStreamFlushBenchmark.flushEveryMessage:gc.alloc.rate.norm               4096  avgt   15    7262.407 ±  17.163    B/op
+EncoderStreamFlushBenchmark.flushEveryMessage:gc.count                         4096  avgt   15       3.000            counts
+EncoderStreamFlushBenchmark.flushEveryMessage:gc.time                          4096  avgt   15       6.000                ms
+EncoderStreamFlushBenchmark.writeMessagesBuffered                                64  avgt   15    1645.178 ±   7.776   us/op
+EncoderStreamFlushBenchmark.writeMessagesBuffered:gc.alloc.rate                  64  avgt   15       5.116 ±   0.024  MB/sec
+EncoderStreamFlushBenchmark.writeMessagesBuffered:gc.alloc.rate.norm             64  avgt   15    8826.308 ±   0.029    B/op
+EncoderStreamFlushBenchmark.writeMessagesBuffered:gc.count                       64  avgt   15       3.000            counts
+EncoderStreamFlushBenchmark.writeMessagesBuffered:gc.time                        64  avgt   15       6.000                ms
+EncoderStreamFlushBenchmark.writeMessagesBuffered                               512  avgt   15    1611.861 ±   4.580   us/op
+EncoderStreamFlushBenchmark.writeMessagesBuffered:gc.alloc.rate                 512  avgt   15       5.212 ±   0.015  MB/sec
+EncoderStreamFlushBenchmark.writeMessagesBuffered:gc.alloc.rate.norm            512  avgt   15    8810.261 ±   0.024    B/op
+EncoderStreamFlushBenchmark.writeMessagesBuffered:gc.count                      512  avgt   15       3.000            counts
+EncoderStreamFlushBenchmark.writeMessagesBuffered:gc.time                       512  avgt   15       5.000                ms
+EncoderStreamFlushBenchmark.writeMessagesBuffered                              4096  avgt   15    1617.355 ±   8.976   us/op
+EncoderStreamFlushBenchmark.writeMessagesBuffered:gc.alloc.rate                4096  avgt   15       5.195 ±   0.029  MB/sec
+EncoderStreamFlushBenchmark.writeMessagesBuffered:gc.alloc.rate.norm           4096  avgt   15    8810.267 ±   0.028    B/op
+EncoderStreamFlushBenchmark.writeMessagesBuffered:gc.count                     4096  avgt   15       3.000            counts
+EncoderStreamFlushBenchmark.writeMessagesBuffered:gc.time                      4096  avgt   15       6.000                ms

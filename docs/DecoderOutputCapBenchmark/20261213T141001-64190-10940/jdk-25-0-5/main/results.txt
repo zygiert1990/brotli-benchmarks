@@ -1,0 +1,21 @@
+Benchmark                                                       (maxOutputChunkSize)  Mode  Cnt       Score   Error   Units
+DecoderOutputCapBenchmark.decompressDataset                                       64  avgt   15    1061.427 ± 2.826   us/op
+DecoderOutputCapBenchmark.decompressDataset:gc.alloc.rate                         64  avgt   15     208.629 ± 0.556  MB/sec
+DecoderOutputCapBenchmark.decompressDataset:gc.alloc.rate.norm                    64  avgt   15  232209.490 ± 0.006    B/op
+DecoderOutputCapBenchmark.decompressDataset:gc.count                              64  avgt   15      12.000          counts
+DecoderOutputCapBenchmark.decompressDataset:gc.time                               64  avgt   15      25.000              ms
+DecoderOutputCapBenchmark.decompressDataset                                      512  avgt   15     398.357 ± 1.320   us/op
+DecoderOutputCapBenchmark.decompressDataset:gc.alloc.rate                        512  avgt   15      87.371 ± 0.290  MB/sec
+DecoderOutputCapBenchmark.decompressDataset:gc.alloc.rate.norm                   512  avgt   15   36496.557 ± 0.004    B/op
+DecoderOutputCapBenchmark.decompressDataset:gc.count                             512  avgt   15       6.000          counts
+DecoderOutputCapBenchmark.decompressDataset:gc.time                              512  avgt   15      13.000              ms
+DecoderOutputCapBenchmark.decompressDataset                                     4096  avgt   15     315.517 ± 1.202   us/op
+DecoderOutputCapBenchmark.decompressDataset:gc.alloc.rate                       4096  avgt   15      36.416 ± 0.139  MB/sec
+DecoderOutputCapBenchmark.decompressDataset:gc.alloc.rate.norm                  4096  avgt   15   12048.443 ± 0.005    B/op
+DecoderOutputCapBenchmark.decompressDataset:gc.count                            4096  avgt   15       6.000          counts
+DecoderOutputCapBenchmark.decompressDataset:gc.time                             4096  avgt   15      12.000              ms
+DecoderOutputCapBenchmark.decompressDataset                                    65536  avgt   15     303.796 ± 0.700   us/op
+DecoderOutputCapBenchmark.decompressDataset:gc.alloc.rate                      65536  avgt   15      27.575 ± 0.063  MB/sec
+DecoderOutputCapBenchmark.decompressDataset:gc.alloc.rate.norm                 65536  avgt   15    8784.425 ± 0.003    B/op
+DecoderOutputCapBenchmark.decompressDataset:gc.count                           65536  avgt   15       3.000          counts
+DecoderOutputCapBenchmark.decompressDataset:gc.time                            65536  avgt   15       6.000              ms

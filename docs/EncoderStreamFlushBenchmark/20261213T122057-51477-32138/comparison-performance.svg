@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1232" height="720" viewBox="0 0 1232 720">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:system-ui,-apple-system,sans-serif;fill:#1f2937}.title{font-size:22px;font-weight:700}.label{font-size:13px}.tick{font-size:12px;fill:#4b5563}.value{font-size:12px;font-weight:600}</style>
+<text x="385.0" y="32" class="title">Execution time (bar length relative to row worst)</text>
+<rect x="385.0" y="50" width="15" height="15" rx="2" fill="#6b7280"/>
+<text x="407.0" y="63" class="label">main</text>
+<rect x="505.0" y="50" width="15" height="15" rx="2" fill="#2563eb"/>
+<text x="527.0" y="63" class="label">jni</text>
+<rect x="625.0" y="50" width="15" height="15" rx="2" fill="#ea580c"/>
+<text x="647.0" y="63" class="label">ffm</text>
+<line x1="385.0" y1="93" x2="385.0" y2="672" stroke="#e5e7eb"/>
+<text x="385.0" y="695" text-anchor="middle" class="tick">0%</text>
+<line x1="535.0" y1="93" x2="535.0" y2="672" stroke="#e5e7eb"/>
+<text x="535.0" y="695" text-anchor="middle" class="tick">25%</text>
+<line x1="685.0" y1="93" x2="685.0" y2="672" stroke="#e5e7eb"/>
+<text x="685.0" y="695" text-anchor="middle" class="tick">50%</text>
+<line x1="835.0" y1="93" x2="835.0" y2="672" stroke="#e5e7eb"/>
+<text x="835.0" y="695" text-anchor="middle" class="tick">75%</text>
+<line x1="985.0" y1="93" x2="985.0" y2="672" stroke="#e5e7eb"/>
+<text x="985.0" y="695" text-anchor="middle" class="tick">100%</text>
+<line x1="385.0" y1="93" x2="385.0" y2="672" stroke="#6b7280" stroke-width="1.5"/>
+<text x="373.0" y="154.0" text-anchor="end" class="label">flushEveryMessage · messageSize=64 bytes</text>
+<rect x="385.0" y="118.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="991.0" y="131.0" class="value">23,671 ± 164 us/op (±0%)</text>
+<rect x="385.0" y="141.0" width="591.7" height="18" rx="2" fill="#2563eb"/>
+<text x="982.7" y="154.0" class="value">23,344 ± 60.1 us/op (-1.4%)</text>
+<rect x="385.0" y="164.0" width="568.7" height="18" rx="2" fill="#ea580c"/>
+<text x="959.7" y="177.0" class="value">★ 22,437 ± 103 us/op (-5.2%)</text>
+<text x="373.0" y="244.0" text-anchor="end" class="label">flushEveryMessage · messageSize=512 bytes</text>
+<rect x="385.0" y="208.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="991.0" y="221.0" class="value">6,952 ± 14.4 us/op (±0%)</text>
+<rect x="385.0" y="231.0" width="589.9" height="18" rx="2" fill="#2563eb"/>
+<text x="980.9" y="244.0" class="value">6,835 ± 12.1 us/op (-1.7%)</text>
+<rect x="385.0" y="254.0" width="574.9" height="18" rx="2" fill="#ea580c"/>
+<text x="965.9" y="267.0" class="value">★ 6,662 ± 25.3 us/op (-4.2%)</text>
+<text x="373.0" y="334.0" text-anchor="end" class="label">flushEveryMessage · messageSize=4096 bytes</text>
+<rect x="385.0" y="298.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="991.0" y="311.0" class="value">2,910 ± 13.7 us/op (±0%)</text>
+<rect x="385.0" y="321.0" width="586.1" height="18" rx="2" fill="#2563eb"/>
+<text x="977.1" y="334.0" class="value">2,843 ± 10.9 us/op (-2.3%)</text>
+<rect x="385.0" y="344.0" width="577.0" height="18" rx="2" fill="#ea580c"/>
+<text x="968.0" y="357.0" class="value">★ 2,799 ± 12.7 us/op (-3.8%)</text>
+<text x="373.0" y="424.0" text-anchor="end" class="label">writeMessagesBuffered · messageSize=64 bytes</text>
+<rect x="385.0" y="388.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="991.0" y="401.0" class="value">1,710 ± 7.264 us/op (±0%)</text>
+<rect x="385.0" y="411.0" width="576.0" height="18" rx="2" fill="#2563eb"/>
+<text x="967.0" y="424.0" class="value">★ 1,642 ± 11.1 us/op (-4.0%)</text>
+<rect x="385.0" y="434.0" width="577.1" height="18" rx="2" fill="#ea580c"/>
+<text x="968.1" y="447.0" class="value">1,645 ± 7.776 us/op (-3.8%)</text>
+<text x="373.0" y="514.0" text-anchor="end" class="label">writeMessagesBuffered · messageSize=512 bytes</text>
+<rect x="385.0" y="478.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="991.0" y="491.0" class="value">1,688 ± 5.844 us/op (±0%)</text>
+<rect x="385.0" y="501.0" width="572.6" height="18" rx="2" fill="#2563eb"/>
+<text x="963.6" y="514.0" class="value">★ 1,611 ± 4.942 us/op (-4.6%)</text>
+<rect x="385.0" y="524.0" width="573.0" height="18" rx="2" fill="#ea580c"/>
+<text x="964.0" y="537.0" class="value">1,612 ± 4.580 us/op (-4.5%)</text>
+<text x="373.0" y="604.0" text-anchor="end" class="label">writeMessagesBuffered · messageSize=4096 bytes</text>
+<rect x="385.0" y="568.0" width="600.0" height="18" rx="2" fill="#6b7280"/>
+<text x="991.0" y="581.0" class="value">1,686 ± 8.365 us/op (±0%)</text>
+<rect x="385.0" y="591.0" width="572.7" height="18" rx="2" fill="#2563eb"/>
+<text x="963.7" y="604.0" class="value">★ 1,609 ± 8.709 us/op (-4.5%)</text>
+<rect x="385.0" y="614.0" width="575.6" height="18" rx="2" fill="#ea580c"/>
+<text x="966.6" y="627.0" class="value">1,617 ± 8.976 us/op (-4.1%)</text>
+</svg>

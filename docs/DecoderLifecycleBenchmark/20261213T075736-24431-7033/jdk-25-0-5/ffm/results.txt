@@ -1,0 +1,21 @@
+Benchmark                                                                          Mode  Cnt     Score    Error   Units
+DecoderLifecycleBenchmark.createAndCloseStream                                     avgt   15     0.305 ±  0.022   us/op
+DecoderLifecycleBenchmark.createAndCloseStream:gc.alloc.rate                       avgt   15  1003.303 ± 67.849  MB/sec
+DecoderLifecycleBenchmark.createAndCloseStream:gc.alloc.rate.norm                  avgt   15   320.000 ±  0.001    B/op
+DecoderLifecycleBenchmark.createAndCloseStream:gc.count                            avgt   15    61.000           counts
+DecoderLifecycleBenchmark.createAndCloseStream:gc.time                             avgt   15    96.000               ms
+DecoderLifecycleBenchmark.createAndCloseStreamOnFourThreads                        avgt   15     0.265 ±  0.004   us/op
+DecoderLifecycleBenchmark.createAndCloseStreamOnFourThreads:gc.alloc.rate          avgt   15  4608.325 ± 64.160  MB/sec
+DecoderLifecycleBenchmark.createAndCloseStreamOnFourThreads:gc.alloc.rate.norm     avgt   15   320.000 ±  0.001    B/op
+DecoderLifecycleBenchmark.createAndCloseStreamOnFourThreads:gc.count               avgt   15   282.000           counts
+DecoderLifecycleBenchmark.createAndCloseStreamOnFourThreads:gc.time                avgt   15   298.000               ms
+DecoderLifecycleBenchmark.createAndDestroyWrapper                                  avgt   15     0.275 ±  0.009   us/op
+DecoderLifecycleBenchmark.createAndDestroyWrapper:gc.alloc.rate                    avgt   15   637.987 ± 20.644  MB/sec
+DecoderLifecycleBenchmark.createAndDestroyWrapper:gc.alloc.rate.norm               avgt   15   184.000 ±  0.001    B/op
+DecoderLifecycleBenchmark.createAndDestroyWrapper:gc.count                         avgt   15    38.000           counts
+DecoderLifecycleBenchmark.createAndDestroyWrapper:gc.time                          avgt   15    74.000               ms
+DecoderLifecycleBenchmark.createAndDestroyWrapperOnFourThreads                     avgt   15     0.247 ±  0.005   us/op
+DecoderLifecycleBenchmark.createAndDestroyWrapperOnFourThreads:gc.alloc.rate       avgt   15  2841.363 ± 61.534  MB/sec
+DecoderLifecycleBenchmark.createAndDestroyWrapperOnFourThreads:gc.alloc.rate.norm  avgt   15   183.988 ±  0.017    B/op
+DecoderLifecycleBenchmark.createAndDestroyWrapperOnFourThreads:gc.count            avgt   15   175.000           counts
+DecoderLifecycleBenchmark.createAndDestroyWrapperOnFourThreads:gc.time             avgt   15   178.000               ms
